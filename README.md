@@ -279,7 +279,7 @@ If this project helped you, consider giving it a ⭐
 
 **Md. Imranul Haque**  
 GitHub: [@mr-imran-haq](https://github.com/mr-imran-haq)  
-Repository: [github.com/mr-imran-haq/animated-web](https://github.com/mr-imran-haq/animated-web)
+Repository: [github.com/mr-imran-haq/animated-web-](https://github.com/mr-imran-haq/animated-web-)
 
 ## 📌 Project Information
 
